@@ -2,10 +2,10 @@
 
 | Field | Value |
 |---|---|
-| Change request / Issue | |
-| Branch | |
-| Pull request | |
-| Reviewer / review evidence | |
-| Merge result | (target branch, merge commit ID and date) |
-| Affected files | |
-| Verification | |
+| Change request / Issue | #1 https://github.com/faiqilhan4-dev/scm-lab-evidence/issues/1 |
+| Branch | issue-1-traceability-template |
+| Pull request | #2 https://github.com/faiqilhan4-dev/scm-lab-evidence/pull/2 |
+| Reviewer / review evidence | faiqilhan4-dev (self-review), Comment, 27 Dec 2026, see pull request #2 |
+| Merge result | Merged into main, merge commit fff1464, 27 Dec 2026 |
+| Affected files | session2/traceability-note.md |
+| Verification | TODO |
