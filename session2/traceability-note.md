@@ -6,6 +6,6 @@
 | Branch | |
 | Pull request | |
 | Reviewer / review evidence | |
-| Merge result | |
+| Merge result | (target branch, merge commit ID and date) |
 | Affected files | |
 | Verification | |
