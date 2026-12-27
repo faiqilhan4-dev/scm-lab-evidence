@@ -10,7 +10,7 @@ Git is a version control system, while GitHub is an online platform for hosting 
 
 ## Q3. Pull requests
 
-A pull request reduces the risk of merging incorrect or unreviewed changes into the `main` branch. If I had committed `PROFILE.md` directly to `main`, I would have bypassed the review process, potentially introducing errors or unwanted changes.
+A pull request reduces the risk of merging incorrect or unreviewed changes into the `main` branch. If I had committed `PROFILE.md` directly to `main`, I would have bypassed the review process, potentially introducing errors or unwanted changes. Before merging, `PROFILE.md` was in the `my-first-branch` branch. It was not part of the `main` branch until the pull request was merged.
 
 ## Q4. Commands
 
