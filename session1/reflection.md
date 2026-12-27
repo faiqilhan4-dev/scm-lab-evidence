@@ -1,14 +1,30 @@
-1\. Fix: name your own commit. The manual asks you to refer to your own commits, and the most recent one, cd1e872, only added teammate.md. For log files, check 951961b, because it added \*.log to .gitignore. Your files wouldn't be deleted; Git would just stop picking up new ones. Rewrite your second sentence with that in mind.
+# Session 1 Reflection
 
+## Q1. Why is a commit history useful?
 
+Commit history is useful for maintenance because it allows me to track changes, identify mistakes and restore previous versions of files. If my log files were not being tracked, I would first check commit `951961b`. In that commit, I added a `.gitignore` file containing `*.log`. This prevented Git from tracking untracked log files without deleting them from my computer.
 
-2\. Fix: the last sentence is wrong. You did scm-lab-evidence in the terminal, but you did the exercise, skills-introduction-to-github, in the browser on GitHub. Say what you did there: a branch, a commit, a pull request and a merge.
+## Q2. Git and GitHub
 
+Git is a version control system, while GitHub is an online platform for hosting Git repositories. Before pushing to GitHub, I could create, edit, stage and commit files in `scm-lab-evidence`. During the browser exercise in `skills-introduction-to-github`, I created a branch named `my-first-branch`, committed the `PROFILE.md` file, opened pull request #2 and merged the changes into `main`.
 
+## Q3. Pull requests
 
-3\. A pull request reduces the risk of merging incorrect or unreviewed changes into the main branch. If I had committed PROFILE.md directly to main, I would have bypassed the review process, potentially introducing errors or unwanted changes.
+A pull request reduces the risk of merging incorrect or unreviewed changes into the `main` branch. If I had committed `PROFILE.md` directly to `main`, I would have bypassed the review process, potentially introducing errors or unwanted changes.
 
+## Q4. Commands
 
+The `git add`, `git commit` and `git merge` commands changed my local repository. The `git pull` command retrieved and integrated changes from GitHub into my local repository. Meanwhile, the `git push` command uploaded my local commits to GitHub and updated the remote repository.
 
-4\. The git add, git commit and git merge commands changed my local repository. The git pull command retrieved and integrated changes from GitHub into my local repository. Meanwhile, the git push command uploaded my local commits to GitHub and updated the remote repository.
+## Concept table
 
+| Term | My definition |
+|---|---|
+| Repository | The `scm-lab-evidence` project and its commit history. |
+| Working tree | The files I created and modified in my local project folder. |
+| Staging area | The area where `README.md` was prepared for committing after using `git add`. |
+| Commit | Commit `c8c15c4`, which saved a snapshot of the project with a message. |
+| Branch | The `session1-notes` branch, which allowed me to work separately from `main`. |
+| Merge | Combining the changes from `session1-notes` into `main`. |
+| Remote | The `origin` reference connected to my GitHub repository. |
+| Push / Pull / Clone | Push uploads commits, pull retrieves and integrates changes, and clone creates a local copy of a repository. |
